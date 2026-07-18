@@ -1,0 +1,16 @@
+{
+  "name": "ticket-welcome-bot",
+  "version": "1.0.0",
+  "description": "Posts a button menu when a Ticket Tool ticket opens (question / broker / guidance / other).",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
